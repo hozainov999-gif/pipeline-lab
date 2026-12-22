@@ -1,0 +1,6 @@
+services:
+  app:
+    image: ${JCR_REGISTRY:-localhost:18081}/docker-release-local/pipeline-lab:${APP_VERSION:?Задайте APP_VERSION}
+    ports:
+      - '127.0.0.1:8080:8000'
+    restart: unless-stopped
